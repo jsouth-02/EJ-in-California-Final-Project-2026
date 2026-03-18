@@ -1,7 +1,7 @@
 # EJ-in-California-Final-Project-2026
 This repository contains the data layers presented in the Story Map I created for my final project for the course Environmental Justice in California. See the README file for citations and documentation for each data layer 
 
-Homeland Infrastructure Foundation-Level Data (HIFLD) (Archived August 2025): HIFLD_PrisonBoundaries_2025
+Homeland Infrastructure Foundation-Level Data (HIFLD) (Archived August 2025): PrisonBoundaries.zip
 https://www.datalumos.org/datalumos/project/240534/version/V1/view?path=/datalumos/240534/fcr:versions/V1
 
 Extreme Heat
