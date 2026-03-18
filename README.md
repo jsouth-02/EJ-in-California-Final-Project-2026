@@ -19,5 +19,5 @@ https://www.fire.ca.gov/Home/What-We-Do/Fire-Resource-Assessment-Program/GIS-Map
 FEMA Flood Hazard Maps: FEMAFlood
 https://hazards.fema.gov/arcgis/rest/services/public/NFHL/MapServer
 
-CalEnviroScreen 4.0
+CalEnviroScreen 4.0: calenviroscreen40shpf2021shp (1).zip
 https://oehha.ca.gov/calenviroscreen
