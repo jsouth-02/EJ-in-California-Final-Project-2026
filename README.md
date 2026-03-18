@@ -4,7 +4,7 @@ This repository contains the data layers presented in the Story Map I created fo
 Homeland Infrastructure Foundation-Level Data (HIFLD) (Archived August 2025): PrisonBoundaries.zip
 https://www.datalumos.org/datalumos/project/240534/version/V1/view?path=/datalumos/240534/fcr:versions/V1
 
-Extreme Heat
+Extreme Heat: AvgExtremeHeatDays_CA.gpkg
 https://climatetoolbox.org/tool/Climate-Mapper
   Settings: 
     Data Products: Future: Projections (through 2100)
